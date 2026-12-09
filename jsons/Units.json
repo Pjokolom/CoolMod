@@ -40,7 +40,7 @@
         "uniqueTo": "Denmark",
         "movement": 2,
         "requiredTech": "Advanced Shipping",
-        "cost": 106,
+        "cost": 200,
         "uniques": [
             "Consumes [1] [Human Resourses]",
             "Founds a new puppet city <by consuming this unit>",
@@ -54,7 +54,7 @@
         "unitType": "Civilian",
         "uniqueTo": "Ellada",
         "movement": 2,
-        "cost": 106,
+        "cost": 200,
         "uniques": [
             "Consumes [1] [Human Resourses]",
             "Founds a new puppet city <by consuming this unit>",
@@ -265,7 +265,7 @@
         "uniqueTo": "Barbarians",
         "movement": 2,
         "strength": 15,
-        "cost": 50,
+        "cost": 90,
         "uniques": [
             "Consumes [1] [Human Resourses]",
             "Unable to pillage tiles",
@@ -484,11 +484,11 @@
     {
         "name": "Chariot Archer",
         "unitType": "Mounted Ranged",
-        "movement": 4,
-        "strength": 6,
+        "movement": 3,
+        "strength": 7,
         "rangedStrength": 10,
-        "cost": 56,
-        "requiredTech": "The Wheel",
+        "cost": 60,
+        "requiredTech": "Archery",
         "requiredResource": "Horses",
         "upgradesTo": "Knight",
         "obsoleteTech": "Chivalry",
@@ -505,13 +505,14 @@
         "uniqueTo": "Egypt",
         "replaces": "Chariot Archer",
         "movement": 5,
-        "strength": 6,
+        "strength": 10,
         "rangedStrength": 10,
-        "cost": 56,
+        "cost": 70,
         "requiredTech": "The Wheel",
         "upgradesTo": "Knight",
         "obsoleteTech": "Chivalry",
         "uniques": [
+            "Consumes [1] [Human Resourses]",
             "No defensive terrain bonus",
             "Rough terrain penalty"
         ],
@@ -581,7 +582,8 @@
         "uniques": [
             "Consumes [1] [Human Resourses]",
             "[+200]% Yield from pillaging tiles",
-            "[+50]% Strength <vs [Mounted] units>",
+            "[+25]% Strength <vs [Mounted] units>",
+            "[+60]% Strength <vs [Siege] units>",
             "[+50]% Strength <vs [Beast] units>"
         ],
         "attackSound": "metalhit"
@@ -658,7 +660,29 @@
         "hurryCostModifier": 20,
         "attackSound": "horse"
     },
-        {
+    {
+        "name": "Mounted Archer",
+        "unitType": "Mounted Ranged",
+        "uniqueTo": "Hetmanate",
+        "replaces": "Chariot Archer",
+        "movement": 4,
+        "strength": 12,
+        "rangedStrength": 10,
+        "cost": 50,
+        "requiredTech": "Archery",
+        "requiredResource": "Horses",
+        "upgradesTo": "Knight",
+        "obsoleteTech": "Chivalry",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[-33]% Strength <vs cities> <when attacking>",
+            "Consumes [1] [Human Resourses]"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "horse"
+    },
+    {
         "name": "Vuoddji",
         "unitType": "Mounted",
         "uniqueTo": "Sapmi",
@@ -924,6 +948,26 @@
         "requiredResource": "Iron",
         "uniques": [
             "Consumes [1] [Human Resourses]"
+        ],
+        "hurryCostModifier": 20,
+        "attackSound": "metalhit"
+    },
+    {
+        "name": "Axeman",
+        "unitType": "Sword",
+        "replaces": "Swordsman",
+        "uniqueTo": "Frankia",
+        "movement": 2,
+        "strength": 14,
+        "cost": 75,
+        "requiredTech": "Iron Working",
+        "upgradesTo": "Longswordsman",
+        "obsoleteTech": "Steel",
+        "requiredResource": "Iron",
+        "uniques": [
+            "Consumes [1] [Human Resourses]",
+            "[+75]% Strength <vs [Siege] units> <when attacking>",
+            "[+50]% Strength <vs [Archery] units> <when attacking>"
         ],
         "hurryCostModifier": 20,
         "attackSound": "metalhit"

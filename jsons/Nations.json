@@ -185,7 +185,7 @@
 
         ],
         "cities": [
-            "Metz","Paris","Aachena","Worms","Trier","Quierzy-sur-Oise","Soissons","Cologne","Herstal","Compiègne",
+            "Metz","Parisrum","Aachena","Worms","Trier","Quierzy-sur-Oise","Soissons","Cologne","Herstal","Compiègne",
 
         ],
         "spyNames": [
@@ -740,8 +740,8 @@
         "neutralHello": "Hello.",
         "hateHello": "Oh, it's you",
         "tradeRequest": "We have many things to discuss and have much to benefit from each other.",
-        "outerColor": [230,210,210],
-        "innerColor": [0,0,225],
+        "outerColor": [230,220,255],
+        "innerColor": [0,0,120],
         "uniqueName": "Scholars of the Jade Hall",
         "uniques": [
             "[+1 Science] from every specialist [in all cities]",
