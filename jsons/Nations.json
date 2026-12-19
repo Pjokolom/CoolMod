@@ -73,6 +73,7 @@
         "leaderName": "Wu Zetian",
         "style": "ass",
         "adjective": ["Chinese"],
+        "favoredReligion": "Confucianism",
         "startBias": ["Avoid [Coast]"],
         "preferredVictoryType": "Scientific",
         "startIntroPart1": "The Blessings of Heaven be upon you. Empress Wu Zetian, most beautiful and haughty ruler of China! Oh great Empress, whose shadow causes the flowers to blossom and the rivers to flow! You are the leader of the Chinese, the oldest and the greatest civilization that humanity has ever produced. China's history stretches back into the mists of time, its people achieving many great things long before the other upstart civilizations were even conceived. China's contributions to the arts and sciences are too many and too wondrous to do justice to - the printing press, gunpowder, the works of Confucius - these are but a few of the gifts China has given to an undeserving world!",
@@ -185,7 +186,7 @@
 
         ],
         "cities": [
-            "Metz","Parisrum","Aachena","Worms","Trier","Quierzy-sur-Oise","Soissons","Cologne","Herstal","Compiègne",
+            "Metz","Parisiorum","Aachena","Worms","Trier","Quierzy-sur-Oise","Soissons","Cologne","Herstal","Compiègne",
 
         ],
         "spyNames": [
@@ -332,6 +333,7 @@
         "name": "Ellada",
         "leaderName": "Basil II Porphyrogenitus",
         "adjective": ["Helenic"],
+        "favoredReligion": "Orthodoxy",
         "startBias": ["Forest"],
         "preferredVictoryType": "Domination",
         "startIntroPart1": "Miau.",
@@ -433,6 +435,7 @@
         "leaderName": "Ukki Väinämöinen",
         "adjective": ["Finokarelian"],
         "startBias": ["Avoid [Coast]"],
+        "favoredReligion": "Ukkonusko",
         "preferredVictoryType": "Domination",
         "startIntroPart1": "Honor and glory be yours, Vaseli Levonen, Marshal of Finokarelland. Your nation lies in the vast, cold North and it's cool.",
         "declaringWar": "I am no stranger to war. What am I going to do is for the greater good.",
@@ -542,6 +545,7 @@
         "adjective": ["Italian"],
         "startBias": ["Avoid [Coast]"],
         "preferredVictoryType": "Domination",
+        "favoredReligion": "Catholicism",
         "startIntroPart1": "Grim days await you, Victor Emmanuel III, King of Italy. Coming to the throne upon the assassination of your father, Italy would soon be plunged into the calamity of the First World War. Heeding to the popular will, you rallied the Italian forces against the forward march of Vienna, taking to the front with your queen to dispense both moral and medical support. But though victorious, Italy's losses would be too great, and the road would for paved for the country's next great threat: Benito Mussolini and his fascism. Luckily, his shadow that loomed upon you and your beautiful nation would not last forever, and soon you indirectly paved the way for a new Italy, one that would seek cooperation with its neighbours instead of competition driven by the culture of the Rinascimento of many centuries ago.",
         "startIntroPart2": "Tireless monarch, the frontlines of Italy once more lay bare and unprotected. Can you rally both soldier and ship to the defense of her borders, ensuring that Italy remains unassailable? Will your nation bring a new Rinascimento to bring new prosperity for her people? Can you build a civilization that will stand the test of time?",
         "declaringWar": "Although unwanted, war is a constant of this world, and it is regrettable that it must fall on us both.",
@@ -627,6 +631,7 @@
         "leaderName": "Gandhi",
         "adjective": ["Indian"],
         "startBias": ["Avoid [Coast]"],
+        "favoredReligion": "Hinduism",
         "preferredVictoryType": "Domination",
         "startIntroPart1": "Greetings, President Mahatma Gandhi, great souled leader of India! You are the ruler of one of the oldest countries in the world with history stretching back almost 10'000 years. A spiritual country, India is the birthplace of three of the world's great religions - Hinduism, Buddhism and Jainism. This is a passionate land of music and color, a land of great wealth and grinding poverty. For centuries, India was divided into kingdoms who fought constantly with each other and against outside invaders. That was, horever, after empires such as Maratha, Maurya and Gupta. In the 12th century AD, India was conquered by Muslim Turks fled from the Mongols. In the early 17th century, the English arrived, and thought a combination of shrewd diplomacy and technological supeiority, they conquered your fragmented nation. England remained in power for some two centuries until driven out by a rising wave of Indian nationalism, a peaceful rebellion unlike any before seen in history, one led by you!",
         "startIntroPart2": "Gandhi, your people look to you to lead them to even greater heights of glory! Can you help your people realize their great potential, to once again become the world's center of arts, culture and religion? Can you build a civilization that will stand the test of time?",
@@ -660,6 +665,7 @@
         "adjective": ["Danish"],
         "startBias": ["Coast"],
         "preferredVictoryType": "Domination",
+        "favoredReligion": "Nordism",
         "startIntroPart1": "Honor and glory be yours, Harald Bluetooth Gormsson, mighty heir of King Gorm of the Old and Thryra Dannebod. Not only were you victorious on the battlefield against the armies of Norway, you also completed massive construction project across the land - numerous Ring Fortresses to protect the populace from invasion and internal strife. You successfully drove off waves of German settlers in 983 AD and sheltered your kingdom from unwanted foreign influence.",
         "startIntroPart2": "Stalwart Viking, the time for greatness is upon you once more. You are called to rise up and lead your people to renewed power and trumph! Will you make the world shudder once more at the very thought of your great armies of the Northsmen? Will you let the Viking battle cry ring out across the crashing waved? Will you build a civilization to stand the test of time?",
         "declaringWar": "If I am to be honest, I tire of those pointless charades. Why don't we settle our disputes on the field of battle, like true men? Perhaps the skalds will sing of your valor... or mine!",
@@ -680,7 +686,7 @@
             "No movement cost to pillage <for [Melee] units>"
         ],
         "cities": [
-            "Copenhagen","Aarhus","Kaupang","Ribe","Viborg","Tunsbers","Roskilde","Hedeby","Oslo","Jelling",
+            "Copenhagen","Aarhus","Kaupang","Ribe","Viborg","Tønsberg","Roskilde","Hedeby","Oslo","Jelling",
             "Truso","Bergen","Faeroerne","Reykjavik","Trondheim","Godthab","Helluland","Lillehammer","Markland","Elsinore",
             "Sarpsborg","Odense","Aalborg","Stavanger","Vorbasse","Schleswig","Kristiansand","Halogaland","Randers","Fredrikstad",
             "Kolding","Horsens","Tromsoe","Vejle","Koge","Sandnes","Holstebro","Slagelse","Drammen","Hillerod",
@@ -696,6 +702,7 @@
         "style": "ass",
         "adjective": ["Japanese"],
         "startBias": ["Coast"],
+        "favoredReligion": "Shinto",
         "preferredVictoryType": "Domination",
         "startIntroPart1": "Blessings upon you, noble Oda Nobunaga, ruler of Japan, the land of the Rising Sun! May you long walk among its flowering blossoms. The Japanese are an island people, proud and pious with a rich culture of arts and letters. Your civilization stretches back thousands of years, years of bloody warfare, expansion and isolation, great wealth and great poverty. In addition to their prowess on the field of battle, your people are also immensely industrious, and their technological innovation and mighty factories are the envy of lesser people everywhere.",
         "startIntroPart2": "Legendary damiyo, will you grab the reins of destiny? Will you bring your family and people the honor and glory they deserve? Will you once again pick up the sword and march to triumph? Will you build a civilization that stands the test of time?",
@@ -731,6 +738,7 @@
         "adjective": ["Korean"],
         "startBias": ["Coast"],
         "preferredVictoryType": "Domination",
+        "favoredReligion": "Buddhism",
         "startIntroPart1": "Greetings to you, exalted King Sejong the Great, servant to the people and protector of the Choson Dynasty! Your glorious vision of prosperity and overwhelming benevolence towards the common man made you the most beloved of all Korean kings. From the earliest days of your reign, the effort you took to provide a fair and just society for all was surpassed only by the technological advances spurred onwards by your unquenched thirst for knowledge. Guided by your wisdom, the scholars of the Jade Hall developed Korea's first written language, Hangul, bringing the light of literature and science to the masses after centuries of literary darkness.",
         "startIntroPart2": "Honorable Sejong, once more the people look to your for guidance. Will you rise to the occasion, bringing harmony and understanding to the people? Can you once again advance your kingdom's standing to such wondrous heights? Can you build a civilization that stands the test of time?",
         "declaringWar": "Jip-hyun-jun (Hall of Worthies) will no longer tolerate your irksome behavior. We will liberate the citizens under your oppression even with force, and enlighten them!",

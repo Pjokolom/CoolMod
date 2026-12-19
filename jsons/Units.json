@@ -473,6 +473,7 @@
             "Coastal Raider I"
         ],
         "uniques": [
+            "Consumes [1] [Human Resourses]",
             "Cannot enter ocean tiles",
             "Can move after attacking",
             "Earn [100]% of the damage done to [Embarked] units as [Gold]"
