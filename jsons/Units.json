@@ -713,7 +713,7 @@
         "movement": 3,
         "strength": 15,
         "cost": 75,
-        "requiredTech": "Compass",
+        "requiredTech": "Iron Working",
         "upgradesTo": "Knight",
         "obsoleteTech": "Chivalry",
         "requiredResource": "Horses",
